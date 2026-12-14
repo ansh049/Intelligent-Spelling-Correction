@@ -1,0 +1,12 @@
+gensim<5,>=4.3
+numpy<3,>=1.26
+streamlit<2,>=1.35
+pandas<3,>=2.0
+matplotlib<4,>=3.7
+fastapi<1,>=0.115
+uvicorn<1,>=0.30
+
+[dev]
+pytest<9,>=8
+ruff<1,>=0.9
+mypy<2,>=1.11

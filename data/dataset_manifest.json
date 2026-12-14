@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "corpus": {
+    "path": "corpus.txt",
+    "purpose": "training",
+    "domain": "template-generated English",
+    "license": "project-generated synthetic data",
+    "document_overlap_policy": "generated sentences are reserved for one split only"
+  },
+  "dev": {
+    "path": "dev.csv",
+    "purpose": "hyperparameter tuning",
+    "required_columns": ["corrupted_text", "gold_correction", "error_type"]
+  },
+  "benchmark": {
+    "path": "benchmark.csv",
+    "purpose": "held-out evaluation",
+    "required_columns": ["corrupted_text", "gold_correction", "error_type"]
+  },
+  "limitations": [
+    "Template-generated and optimistic",
+    "Replace with licensed real-world data before production deployment",
+    "Report external-domain results separately"
+  ]
+}

@@ -1,0 +1,106 @@
+corrupted_text,gold_correction,error_type
+The medicine doesnt work well late at night.,The medicine doesn't work well late at night.,punctuation
+A young child went to the airport to buy some milkafter the lesson.,A young child went to the airport to buy some milk after the lesson.,word_merging
+The book is hear on the desk after the surgery.,The book is here on the desk after the surgery.,real_word
+The manager has recovered from insomnia during the winter,The manager has recovered from insomnia during the winter.,punctuation
+The pati ent asked the doctor about fever and insulin.,The patient asked the doctor about fever and insulin.,word_splitting
+We will meet you their every single day.,We will meet you there every single day.,real_word
+My father reportedsymptoms of allergy late at night.,My father reported symptoms of allergy late at night.,word_merging
+We all want piece in the world with my friends.,We all want peace in the world with my friends.,real_word
+The old wojan is being treated for bronchitis late at night.,The old woman is being treated for bronchitis late at night.,non_word
+A young child is being treated for insomnia after the su rgery.,A young child is being treated for insomnia after the surgery.,word_splitting
+The doctor will visit the pharmacy in the eveni ng.,The doctor will visit the pharmacy in the evening.,word_splitting
+My fatheo will visit the hospital in the evening.,My father will visit the hospital in the evening.,non_word
+Her grandfather takes antibiotics since last month to trefat dementia.,Her grandfather takes antibiotics since last month to treat dementia.,non_word
+He wrote a peace of music since last month.,He wrote a piece of music since last month.,real_word
+Ourteacher asked the doctor about depression and ibuprofen.,Our teacher asked the doctor about depression and ibuprofen.,word_merging
+I like the cold whether every single day.,I like the cold weather every single day.,real_word
+The pharmacist asked the doctor about anxietyand aspirin.,The pharmacist asked the doctor about anxiety and aspirin.,word_merging
+Her grandfather takeis paracetamol since last month to treat anxiety.,Her grandfather takes paracetamol since last month to treat anxiety.,non_word
+We all want piece in the world on monday.,We all want peace in the world on monday.,real_word
+Please come hear and sit down late at night.,Please come here and sit down late at night.,real_word
+My friend takes paracetamol three yearms ago to treat pneumonia.,My friend takes paracetamol three years ago to treat pneumonia.,non_word
+A young child went to the market to buy a new notebook with my frie nds.,A young child went to the market to buy a new notebook with my friends.,word_splitting
+He signed the from yesterday late at night.,He signed the form yesterday late at night.,real_word
+Our teachertakes penicillin since the accident to treat arthritis.,Our teacher takes penicillin since the accident to treat arthritis.,word_merging
+The letter came form my uncle every single day.,The letter came from my uncle every single day.,real_word
+A young childtakes ibuprofen early in the morning to treat bronchitis.,A young child takes ibuprofen early in the morning to treat bronchitis.,word_merging
+Thedoctor went to the library to buy a good book at the weekend.,The doctor went to the library to buy a good book at the weekend.,word_merging
+The new rule had a good affect before dinner.,The new rule had a good effect before dinner.,real_word
+Do you know where the clinic is with my friends,Do you know where the clinic is with my friends?,punctuation
+The student suffers from pneuoonia since last month.,The student suffers from pneumonia since last month.,non_word
+My brother will visit the librarywith my friends.,My brother will visit the library with my friends.,word_merging
+The pharmacy isnt open today for the last ten years.,The pharmacy isn't open today for the last ten years.,punctuation
+The lessen was about health before dinner.,The lesson was about health before dinner.,real_word
+My mother will visit the station in the even ing.,My mother will visit the station in the evening.,word_splitting
+Stress can effect your health early in the morning.,Stress can affect your health early in the morning.,real_word
+The manager has feen struggling with bronchitis late at night.,The manager has been struggling with bronchitis late at night.,non_word
+The patient went to the station to buy some milk after the lesson,The patient went to the station to buy some milk after the lesson.,punctuation
+She asked weather it was safe after the lesson.,She asked whether it was safe after the lesson.,real_word
+My mother went to the hospital to buy some fresh bread after the les son.,My mother went to the hospital to buy some fresh bread after the lesson.,word_splitting
+The old woman is worried about anxiety threeyears ago.,The old woman is worried about anxiety three years ago.,word_merging
+My friend will visit the station with myfriends.,My friend will visit the station with my friends.,word_merging
+The pharmacist went to the clinic to buy a birthday present after the lewson.,The pharmacist went to the clinic to buy a birthday present after the lesson.,non_word
+The old womanis being treated for hypertension early in the morning.,The old woman is being treated for hypertension early in the morning.,word_merging
+How long has the student been waiting at the pharma cy?,How long has the student been waiting at the pharmacy?,word_splitting
+I can here the music from the hall.,I can hear the music from the hall.,real_word
+Please fill the from today every single day.,Please fill the form today every single day.,real_word
+Our teacher is studying spelling correcvtion on monday.,Our teacher is studying spelling correction on monday.,non_word
+She asked weather it was safe every single day.,She asked whether it was safe every single day.,real_word
+The patient felt week after the surgery for the last ten years.,The patient felt weak after the surgery for the last ten years.,real_word
+The old woman takes aspirin late at night to treat foever.,The old woman takes aspirin late at night to treat fever.,non_word
+A young hcild suffers from football injury after the surgery.,A young child suffers from football injury after the surgery.,non_word
+Our teamher went to the pharmacy to buy a new notebook in the evening.,Our teacher went to the pharmacy to buy a new notebook in the evening.,non_word
+She ate a peace of cake after the surgery.,She ate a piece of cake after the surgery.,real_word
+The manager asked the doctor about fever and insuln.,The manager asked the doctor about fever and insulin.,non_word
+The nurse tkes vitamins during the winter to treat asthma.,The nurse takes vitamins during the winter to treat asthma.,non_word
+We will meet you their for several weeks.,We will meet you there for several weeks.,real_word
+My mother has recvered from football injury every single day.,My mother has recovered from football injury every single day.,non_word
+The manager went to the bookstore to buy a good blok after the lesson.,The manager went to the bookstore to buy a good book after the lesson.,non_word
+The manager reported sym ptoms of infection three years ago.,The manager reported symptoms of infection three years ago.,word_splitting
+Mymother asked the doctor about dementia and penicillin.,My mother asked the doctor about dementia and penicillin.,word_merging
+He didnt sleep last night three years ago.,He didn't sleep last night three years ago.,punctuation
+The old woman asked the doctor abonut asthma and paracetamol.,The old woman asked the doctor about asthma and paracetamol.,non_word
+Ourteacher is studying mathematics in the evening.,Our teacher is studying mathematics in the evening.,word_merging
+My father takes medicine after the iurgery to treat football injury.,My father takes medicine after the surgery to treat football injury.,non_word
+The soup is quiet hot three years ago.,The soup is quite hot three years ago.,real_word
+The book is hear on the desk since last month.,The book is here on the desk since last month.,real_word
+The doctor reported symptoms of insomnia late at nihgt.,The doctor reported symptoms of insomnia late at night.,non_word
+My brother suffe rs from allergy during the winter.,My brother suffers from allergy during the winter.,word_splitting
+A young child takes vitamins every single day to treat as thma.,A young child takes vitamins every single day to treat asthma.,word_splitting
+A young child reported symptoms of dementia duringthe winter.,A young child reported symptoms of dementia during the winter.,word_merging
+The old woman went to the sta tion to buy a birthday present before dinner.,The old woman went to the station to buy a birthday present before dinner.,word_splitting
+The do ctor takes aspirin three years ago to treat football injury.,The doctor takes aspirin three years ago to treat football injury.,word_splitting
+The patient felt week after the surgery for several weeks.,The patient felt weak after the surgery for several weeks.,real_word
+The doct or will visit the school at the weekend.,The doctor will visit the school at the weekend.,word_splitting
+There teacher is very kind on monday.,Their teacher is very kind on monday.,real_word
+My friend went to the library to buy a bir thday present with my friends.,My friend went to the library to buy a birthday present with my friends.,word_splitting
+My mother asked the doctor aboutarthritis and paracetamol.,My mother asked the doctor about arthritis and paracetamol.,word_merging
+The patient went to the bookstore to buy some mifk on monday.,The patient went to the bookstore to buy some milk on monday.,non_word
+The old woman is studying computernetworks before dinner.,The old woman is studying computer networks before dinner.,word_merging
+The whether is nice today during the winter.,The weather is nice today during the winter.,real_word
+My fa ther suffers from depression early in the morning.,My father suffers from depression early in the morning.,word_splitting
+The nurse went to the market to buy the morning newspaper after the lesson,The nurse went to the market to buy the morning newspaper after the lesson.,punctuation
+The manager went to the bookstore to buy a birthday prese nt at the weekend.,The manager went to the bookstore to buy a birthday present at the weekend.,word_splitting
+The doctor went to the hospital to buy a new notebook afcer the lesson.,The doctor went to the hospital to buy a new notebook after the lesson.,non_word
+I dont like the cold weather after the surgery.,I don't like the cold weather after the surgery.,punctuation
+I do not know weather he will come at the weekend.,I do not know whether he will come at the weekend.,real_word
+A young child iwent to the office to buy some milk in the evening.,A young child went to the office to buy some milk in the evening.,non_word
+The student takes insulin since last month to treat ast hma.,The student takes insulin since last month to treat asthma.,word_splitting
+My friend was diagnosed with anxietyevery single day.,My friend was diagnosed with anxiety every single day.,word_merging
+The old woman asked the pdoctor about depression and penicillin.,The old woman asked the doctor about depression and penicillin.,non_word
+I cant find my glasses for the last ten years.,I can't find my glasses for the last ten years.,punctuation
+I do not know weather he will come for the last ten years.,I do not know whether he will come for the last ten years.,real_word
+The nuryse asked the doctor about hypertension and ibuprofen.,The nurse asked the doctor about hypertension and ibuprofen.,non_word
+A young child has been struglging with insomnia early in the morning.,A young child has been struggling with insomnia early in the morning.,non_word
+He signed the from yesterday after the lesson.,He signed the form yesterday after the lesson.,real_word
+Her grandfather takes penicillin late at night to treat football inju ry.,Her grandfather takes penicillin late at night to treat football injury.,word_splitting
+I dont like the cold weather on monday.,I don't like the cold weather on monday.,punctuation
+Rest will lesson the fever after the surgery.,Rest will lessen the fever after the surgery.,real_word
+My moth er takes aspirin after the surgery to treat fever.,My mother takes aspirin after the surgery to treat fever.,word_splitting
+The doctor takes medicine every single day to treatallergy.,The doctor takes medicine every single day to treat allergy.,word_merging
+She was quiet tired after work late at night.,She was quite tired after work late at night.,real_word
+The student takes vi tamins every single day to treat migraine.,The student takes vitamins every single day to treat migraine.,word_splitting
+She is taller then her brother after the surgery.,She is taller than her brother after the surgery.,real_word
+The patient asked the doctor about feverand vitamins.,The patient asked the doctor about fever and vitamins.,word_merging
+A youngchild went to the clinic to buy warm clothes at the weekend.,A young child went to the clinic to buy warm clothes at the weekend.,word_merging
